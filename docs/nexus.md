@@ -32,3 +32,5 @@ By DooDesch. Uses UE4SS. Code license: MIT.
 [![DooDesch Mods on Discord](https://mods.doodesch.de/img/card.png)](https://mods.doodesch.de)
 
 Join the DooDesch Mods Discord: update pings, polls on what comes next, and playtests of new mods.
+
+Thank you to everyone who has endorsed Escape Fix. I build these by myself after hours, and it makes me happy.
